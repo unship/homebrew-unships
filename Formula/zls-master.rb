@@ -9,28 +9,28 @@
 class ZlsMaster < Formula
   desc "Language server for the Zig programming language"
   homepage "https://github.com/zigtools/zls"
-  version "0.18.0-dev.71+37a0d598"
+  version "0.18.0-dev.74+98e5889b"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://builds.zigtools.org/zls-aarch64-macos-0.18.0-dev.71+37a0d598.tar.xz"
-      sha256 "cafa237596f559a0c6bbf4d8b5932694639820cdee6aebbca71beba075af0c69"
+      url "https://builds.zigtools.org/zls-aarch64-macos-0.18.0-dev.74+98e5889b.tar.xz"
+      sha256 "7b388274a1d70ba6c6a842b907a8594aa3730091d90a19cce77d652ad9427a73"
     end
     on_intel do
-      url "https://builds.zigtools.org/zls-x86_64-macos-0.18.0-dev.71+37a0d598.tar.xz"
-      sha256 "7513fd6c572025a032c38b2482850d963232ad20c02fa5de0fd6207cc45fb4ce"
+      url "https://builds.zigtools.org/zls-x86_64-macos-0.18.0-dev.74+98e5889b.tar.xz"
+      sha256 "14b9cf78f28c619882a2e68865b6575d9d2f195f846f75d948e7a4e955993c81"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://builds.zigtools.org/zls-aarch64-linux-0.18.0-dev.71+37a0d598.tar.xz"
-      sha256 "2a9ae4c549c6139a745a4d1a5c07772a19061f57e9409b0783e72942f1632f8f"
+      url "https://builds.zigtools.org/zls-aarch64-linux-0.18.0-dev.74+98e5889b.tar.xz"
+      sha256 "210a3021d19d5e2451fe458ac8c94253092bc80ecaf607f7a09b3d813e26853e"
     end
     on_intel do
-      url "https://builds.zigtools.org/zls-x86_64-linux-0.18.0-dev.71+37a0d598.tar.xz"
-      sha256 "9dd9ab6cddab01769917a72b35277a54ff9e589bbfdf9309cc4ab36d89764e2e"
+      url "https://builds.zigtools.org/zls-x86_64-linux-0.18.0-dev.74+98e5889b.tar.xz"
+      sha256 "737d6a993b9c93069edb5549d01ff41d5bcdf6c15336924136d201f9d8af9ae8"
     end
   end
 
