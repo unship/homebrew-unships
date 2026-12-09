@@ -8,28 +8,28 @@
 class ZigMaster < Formula
   desc "Programming language designed for robustness, optimality, and clarity"
   homepage "https://ziglang.org"
-  version "0.18.0-dev.1452+1261d08ff"
+  version "0.18.0-dev.1708+99ab0934a"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.1452+1261d08ff.tar.xz"
-      sha256 "9238f41be437cedf9c18593529aa79c45a1f80db488364e92bff8587024aeb11"
+      url "https://ziglang.org/builds/zig-aarch64-macos-0.18.0-dev.1708+99ab0934a.tar.xz"
+      sha256 "05d3de6ab527bf8624ac2ef78ad9d167c0e2552497a70844189f96c988912f01"
     end
     on_intel do
-      url "https://ziglang.org/builds/zig-x86_64-macos-0.18.0-dev.1452+1261d08ff.tar.xz"
-      sha256 "efda34645990380a40e23c48e2582682999a6b77694ecfe27da05cc930a128eb"
+      url "https://ziglang.org/builds/zig-x86_64-macos-0.18.0-dev.1708+99ab0934a.tar.xz"
+      sha256 "dca3906afc3794e28d7da071c884abb54cbb98cacfb31948c4f904b5c2c0ee49"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://ziglang.org/builds/zig-aarch64-linux-0.18.0-dev.1452+1261d08ff.tar.xz"
-      sha256 "53b3906024dd4dba56fd06058b811e9e47aefecc7934d3f56a9de6345c7498ce"
+      url "https://ziglang.org/builds/zig-aarch64-linux-0.18.0-dev.1708+99ab0934a.tar.xz"
+      sha256 "c4f71c05be4178627e8fac65d332b5a687d0da47ad40050c37e45829333b229b"
     end
     on_intel do
-      url "https://ziglang.org/builds/zig-x86_64-linux-0.18.0-dev.1452+1261d08ff.tar.xz"
-      sha256 "224079cf8d2c02a70c4a78f4424db84b425d057f1a6c2bc82deb387f25983abf"
+      url "https://ziglang.org/builds/zig-x86_64-linux-0.18.0-dev.1708+99ab0934a.tar.xz"
+      sha256 "0e0c5410bbf4bdc01db53d3e48c2089e255927434b8f3aedd22d936755dbf979"
     end
   end
 
