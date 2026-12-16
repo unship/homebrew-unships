@@ -11,8 +11,8 @@
 class TileserverGl < Formula
   desc "Map tile server for vector and raster tiles with server-side GL rendering"
   homepage "https://github.com/maptiler/tileserver-gl"
-  url "https://registry.npmjs.org/tileserver-gl/-/tileserver-gl-5.7.0.tgz"
-  sha256 "f8450499a20828abd3eab85beaef229960cd87da96bbb8d2d05c6d110cd22534"
+  url "https://registry.npmjs.org/tileserver-gl/-/tileserver-gl-5.8.0.tgz"
+  sha256 "474fdde8ea6b66478a8ff7f629574604826f5dc3c7f6095f9201cf84ec61dbbb"
   license "BSD-2-Clause"
 
   depends_on :macos
